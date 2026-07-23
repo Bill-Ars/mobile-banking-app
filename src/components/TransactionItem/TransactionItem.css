@@ -1,0 +1,58 @@
+.transaction-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 0;
+}
+
+.transaction-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: var(--radius-md);
+
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+.transaction-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+
+    flex: 1;
+}
+
+.transaction-title {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.transaction-subtitle {
+    font-size: 0.75rem;
+    color: var(--gray-400);
+}
+
+.transaction-date {
+    font-size: 0.7rem;
+    color: var(--gray-400);
+}
+
+.transaction-amount {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.transaction-amount.negative {
+    color: #E74C3C;
+}
+
+.transaction-amount.positive {
+    color: #2ECC71;
+}

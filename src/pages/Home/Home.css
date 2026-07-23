@@ -1,0 +1,40 @@
+.home {
+    min-height: 100vh;
+    padding-bottom: 90px;
+    background: var(--gray-100);
+    position: relative;
+}
+
+.home-content {
+    padding: 0 20px 20px;
+}
+
+.activity-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+
+    padding: 18px;
+    margin-top: 20px;
+}
+
+.activity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 10px;
+}
+
+.activity-header h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.see-all {
+    font-size: 0.8rem;
+    color: var(--primary);
+    font-weight: 600;
+    cursor: pointer;
+}

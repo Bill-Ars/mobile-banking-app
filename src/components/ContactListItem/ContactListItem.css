@@ -1,0 +1,63 @@
+.contact-item{
+
+    display:flex;
+    align-items:center;
+
+    padding:15px 0;
+
+    cursor:pointer;
+
+    border-bottom:1px solid #ececec;
+
+    transition:.2s;
+}
+
+.contact-item:last-child{
+    border-bottom:none;
+}
+
+.contact-item:hover{
+    background:#fafafa;
+}
+
+.contact-avatar{
+
+    width:42px;
+    height:42px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#555;
+
+    font-size:12px;
+    font-weight:600;
+
+    margin-right:14px;
+}
+
+.contact-info{
+
+    flex:1;
+}
+
+.contact-info h4{
+
+    font-size:14px;
+    color:#222;
+    margin-bottom:4px;
+}
+
+.contact-info p{
+
+    font-size:12px;
+    color:#9ca3af;
+}
+
+.contact-arrow{
+
+    color:#666;
+}

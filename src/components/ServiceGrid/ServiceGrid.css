@@ -1,0 +1,51 @@
+.service-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+
+    padding: 18px;
+
+    margin-top: -20px; /* sobe por cima do gradiente, como na imagem */
+    position: relative;
+    z-index: 1;
+}
+
+.service-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+
+    margin-bottom: 14px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 18px;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+
+    cursor: pointer;
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+}
+
+.service-label {
+    font-size: 0.7rem;
+    color: var(--gray-700);
+    text-align: center;
+}

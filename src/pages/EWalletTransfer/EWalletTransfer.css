@@ -1,0 +1,70 @@
+.ewallet-transfer {
+  min-height: 100vh;
+  background: #f5f6fa;
+}
+
+.ewallet-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  background: linear-gradient(
+      160deg,
+      #0d5c63,
+      #1ca39f
+  );
+  color: white;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+
+.ewallet-header h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.back-btn {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: rgba(255,255,255,.15);
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+.search-box {
+  margin: 20px;
+  height: 45px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: none;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+.contact-list {
+  margin: 0 20px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.contact-list h4 {
+  font-size: 0.95rem;
+  color: #111827;
+  font-weight: 600;
+  margin-bottom: 10px;
+}

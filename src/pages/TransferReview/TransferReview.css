@@ -1,0 +1,125 @@
+.transfer-review{
+
+    min-height:100vh;
+
+    background:#f5f6fa;
+
+}
+
+
+.review-header{
+
+    height:70px;
+
+    background:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    padding:0 20px;
+
+}
+
+
+.review-header button{
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#f1f1f1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.review-header h2{
+
+    font-size:1.1rem;
+
+}
+
+
+
+
+.category{
+
+    margin:20px;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:15px;
+
+}
+
+
+.category h3{
+
+    font-size:1rem;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:10px;
+
+}
+
+
+
+.category-item{
+
+    border:1px solid #eee;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    font-size:.85rem;
+
+}
+
+
+
+.category-item.active{
+
+    border:1px solid #008f83;
+
+}
+
+
+
+.review-button{
+
+    margin:30px 20px;
+
+}

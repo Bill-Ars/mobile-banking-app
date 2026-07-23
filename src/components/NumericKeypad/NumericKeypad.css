@@ -1,0 +1,30 @@
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    padding: 0 30px;
+}
+
+.keypad-key {
+    height: 64px;
+
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--text);
+
+    background: transparent;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+}
+
+.keypad-key:active {
+    background: var(--gray-100);
+}
+
+.keypad-key.empty {
+    cursor: default;
+    background: transparent;
+}

@@ -1,0 +1,95 @@
+.transfer-amount {
+    min-height: 100vh;
+    background: #f5f6fa;
+    display: flex;
+    flex-direction: column;
+}
+
+.transfer-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+}
+
+.transfer-header h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.back-btn {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #f3f4f6;
+
+    cursor: pointer;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin: 20px;
+    padding: 18px;
+
+    background: white;
+
+    border-radius: 16px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+}
+
+.avatar {
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 600;
+    color: #222;
+}
+
+.contact-card h3 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.contact-card p {
+    font-size: .85rem;
+    color: #777;
+}
+
+.amount {
+    text-align: center;
+    margin: 20px 0 35px;
+}
+
+.amount p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.amount h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.confirm-button {
+    margin: 40px 24px 24px;
+}

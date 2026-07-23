@@ -1,0 +1,74 @@
+.signup{
+
+    min-height:100vh;
+
+    background:#F4F4F4;
+
+}
+
+.signup-container{
+
+    padding:25px;
+
+}
+
+.signup-container h1{
+
+    margin-bottom:8px;
+    
+
+    font-size:32px;
+
+}
+
+.signup-container p{
+
+    margin-bottom:30px;
+
+    color:#666;
+
+    line-height:1.6;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    margin-bottom:18px;
+
+}
+
+.form-group label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.signup-footer{
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:6px;
+
+    font-size:14px;
+
+}
+
+.signup-footer a{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
