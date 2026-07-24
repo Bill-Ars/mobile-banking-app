@@ -33,21 +33,21 @@ function Login() {
       
       <div className="login-container">
 
-        <h1>Entrar</h1>
+        <h1>Log In</h1>
 
 
         <p>
-          <strong>Por favor, insira o seu número de telefone para continuar a entrar na aplicação.</strong>
+          <strong>Please enter your phone number to proceed with logging into the app.</strong>
         </p>
 
 
         <div className="form-group">
 
-          <label>Número de Telefone</label>
+          <label>Phone Number</label>
 
           <Input
             type="text"
-            placeholder="Digite o número de telefone"
+            placeholder="Input phone number"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
           />
@@ -57,7 +57,7 @@ function Login() {
 
 
         <Button
-          text="Continuar"
+          text="Continue"
           disabled={!isFormValid}
           onClick={handleContinue}
         />
@@ -67,9 +67,9 @@ function Login() {
         <div className="login-footer">
 
 
-          <span>Não tem uma conta?</span>
+          <span>Don't have an account?</span>
 
-          <Link to="/signup">Criar Conta</Link>
+          <Link to="/signup">Sign Up</Link>
 
         </div>
 

@@ -1,68 +1,66 @@
 const contacts = [
   {
     id: 1,
-    initials: "AM",
+    initials: "AT",
     color: "#DDF8F3",
-    name: "Ana Macie",
-    phone: "+258 84 123 4567"
+    name: "Anthony Taylor",
+    phone: "(319) 381-1738"
   },
-
-  
   {
     id: 2,
-    initials: "CM",
-    color: "#FFE4E5",
-    name: "Carlos Mucavele",
-    phone: "+258 82 345 6789"
+    initials: "EC",
+    color: "#FFE4E4",
+    name: "Ellie Clark",
+    phone: "(521) 281-3427"
   },
   {
     id: 3,
-    initials: "FM",
+    initials: "FH",
     color: "#EEF0FF",
-    name: "Fátima Mahumane",
-    phone: "+258 86 234 5678"
+    name: "Frank Herbert",
+    phone: "(212) 127-4371"
   },
   {
     id: 4,
     initials: "JM",
     color: "#FFF3D6",
-    name: "João Matavele",
-    phone: "+258 87 456 7890"
+    name: "James Miller",
+    phone: "(415) 555-2671"
   },
   {
     id: 5,
-    initials: "AM",
+    initials: "AP",
     color: "#E8F3FF",
-    name: "Amélia Mondlane",
-    phone: "+258 84 567 8901"
+    name: "Anna Parker",
+    phone: "(212) 646-3333"
   },
   {
     id: 6,
-    initials: "EM",
+    initials: "MT",
     color: "#DDF8F3",
-    name: "Eduardo Manjate",
-    phone: "+258 85 678 9012"
+    name: "Michael Thompson",
+    phone: "(310) 555-0199"
   },
   {
     id: 7,
-    initials: "LC",
+    initials: "SR",
     color: "#F6EFFF",
-    name: "Lúcia Chissano",
-    phone: "+258 82 789 0123"
+    name: "Sarah Roberts",
+    phone: "(773) 202-2000"
   },
   {
     id: 8,
-    initials: "PM",
+    initials: "DW",
     color: "#FFE5E5",
-    name: "Paulo Mavota",
-    phone: "+258 86 890 1234"
+    name: "David Wilson",
+    phone: "(617) 555-1032"
   },
   {
     id: 9,
-    initials: "SN",
+    initials: "EL",
     color: "#DDF8F3",
-    name: "Sofia Nhantumbo",
-    phone: "+258 87 901 2345"
+    name: "Emily Lewis",
+    phone: "(415) 123-4567"
   },
 ];
 

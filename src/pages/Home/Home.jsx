@@ -10,6 +10,7 @@ import BottomNav from "../../components/BottomNav/BottomNav";
 
 const transactions = [
   { id: 1, Icon: Car, color: "#3498DB", title: "Transporte", subtitle: "Pagamento com QR Code", date: "Hoje, 08:31", amount: -12.71 },
+
   { id: 2, Icon: Clapperboard, color: "#8E5CE8", title: "Entretenimento", subtitle: "Pagamento a Carlos Mucavele", date: "Ter 28, 11:23", amount: -45.00 },
   { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Comida & Bebidas", subtitle: "Pagamento com QR Code", date: "Seg 27, 13:18", amount: -31.24 },
   { id: 4, Icon: ShoppingBag, color: "#F5A623", title: "Compras", subtitle: "Transferência para BIM", date: "Seg 27, 10:42", amount: -120.00 },
@@ -24,9 +25,13 @@ function Home() {
     // topup e withdraw ficam para depois
   };
 
+
+
   const handleServiceClick = (serviceId) => {
     // navegação futura por categoria
   };
+
+
 
   return (
     <div className="home">
@@ -46,6 +51,8 @@ function Home() {
           {transactions.map((tx) => (
             <TransactionItem key={tx.id} {...tx} />
           ))}
+
+          
         </div>
 
       </div>

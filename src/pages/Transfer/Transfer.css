@@ -1,25 +1,23 @@
 .transfer {
+    display: flex;
+    flex-direction: column;
     min-height: 100vh;
-    background: #f5f6fa;
+    background: #dde0de;
 }
 
 .transfer-header {
+    margin: 15px 19px 30px;
+    padding: 20px 15px;
     display: flex;
     align-items: center;
-    gap: 15px;
-    padding: 22px;
-    background: linear-gradient(
-        160deg,
-        #0d5c63,
-        #1ca39f
-    );
-    color: white;
-    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    gap: 16px;
+    color: #125026;
 }
 
 .transfer-header h2 {
     font-size: 1.1rem;
     font-weight: 600;
+    color: #0d5c63;
 }
 
 .back-btn {
@@ -29,8 +27,8 @@
     justify-content: center;
     align-items: center;
     border-radius: 50%;
-    background: rgba(255,255,255,.15);
-    color: white;
+    background: white;
+    border: none;
     cursor: pointer;
 }
 
@@ -38,30 +36,32 @@
     margin: 20px;
     background: white;
     padding: 20px;
-    border-radius: 15px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
 }
 
 .transfer-options h4 {
-    font-size: 0.95rem;
+    font-size: 1rem;
     margin-bottom: 15px;
     color: #111827;
     font-weight: 600;
 }
 
 .options-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
 }
 
 .option-card {
-    padding: 25px 20px;
-    border-radius: 12px;
+    box-sizing: border-box;
+    flex: 1;
+    height: 100px;
+    border-radius: var(--radius-lg);
+    padding: 14px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
+    justify-content: space-between;
     cursor: pointer;
     transition: transform 0.2s;
 }
@@ -70,21 +70,37 @@
     transform: translateY(-2px);
 }
 
+.option-icon-box {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.option-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: white;
+}
+
 .bank-transfer {
     background: linear-gradient(145deg, #0d5c63, #1ca39f);
-    color: white;
 }
 
 .ewallet-transfer {
-    background: linear-gradient(145deg, #3b82f6, #818cf8);
-    color: white;
+    background: linear-gradient(145deg, #160eb4, #6366f1);
 }
 
 .frequently-transferred {
-    margin: 0 20px;
+    margin: 0 20px 20px;
     background: white;
-    border-radius: 15px;
+    border-radius: var(--radius-lg);
     padding: 20px;
+    box-shadow: var(--shadow);
 }
 
 .frequently-transferred h4 {
@@ -95,5 +111,5 @@
 }
 
 .contact-list {
-    margin-top:8px;
+    margin-top: 8px;
 }

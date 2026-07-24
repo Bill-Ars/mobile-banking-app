@@ -13,30 +13,35 @@ function Transfer() {
     <div className="transfer">
       <div className="transfer-header">
         <button className="back-btn" onClick={() => navigate(-1)}>
-          <ArrowLeft size={20} />
+          <ArrowLeft size={20} color="#111827" />
         </button>
-        <h2>Transferência</h2>
+        <h2>Transfer</h2>
       </div>
 
       <div className="transfer-options">
-        <h4>Opção de Transferência</h4>
+        <h4>Transfer Option</h4>
         <div className="options-grid">
           <div className="option-card bank-transfer">
-            <Landmark size={24} />
-            <span>Transferência Bancária</span>
+            <span className="option-icon-box">
+              <Landmark size={22} />
+            </span>
+            <span className="option-label">Bank Transfer</span>
           </div>
-          <div 
-            className="option-card ewallet-transfer" 
+
+          <div
+            className="option-card ewallet-transfer"
             onClick={() => navigate("/ewallet-transfer")}
           >
-            <Wallet size={24} />
-            <span>M-Pesa</span>
+            <span className="option-icon-box">
+              <Wallet size={22} />
+            </span>
+            <span className="option-label">E-Wallet</span>
           </div>
         </div>
       </div>
 
       <div className="frequently-transferred">
-        <h4>Contactos Frequentes</h4>
+        <h4>Frequently Transferred</h4>
         <div className="contact-list">
           {contacts.slice(0, 3).map((contact) => (
             <ContactListItem
