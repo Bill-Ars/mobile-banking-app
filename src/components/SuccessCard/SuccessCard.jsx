@@ -20,13 +20,13 @@ function SuccessCard({ amount, contact }) {
 
 
             <h3>
-                Transfer Successful
+                Transferência Realizada com Sucesso
             </h3>
 
 
 
             <h1>
-                ${amount}
+                MZN {amount}
             </h1>
 
 
@@ -34,9 +34,10 @@ function SuccessCard({ amount, contact }) {
             <div className="transaction-info">
 
 
+
                 <div>
                     <span>
-                        Reference Number
+                        Número de Referência
                     </span>
 
                     <p>
@@ -46,34 +47,37 @@ function SuccessCard({ amount, contact }) {
 
 
 
+
                 <div>
                     <span>
-                        Status
+                        Estado
                     </span>
 
                     <p className="success-text">
-                        Success ✓
+                        Sucesso ✓
                     </p>
                 </div>
 
 
 
 
+
                 <div>
                     <span>
-                        Category
+                        Categoria
                     </span>
 
                     <p>
-                        Gifts
+                        Presentes
                     </p>
                 </div>
 
 
 
+
                 <div>
                     <span>
-                        Recipient Name
+                        Nome do Destinatário
                     </span>
 
                     <p>
@@ -84,10 +88,9 @@ function SuccessCard({ amount, contact }) {
 
 
 
-
                 <div>
                     <span>
-                        Account
+                        Conta
                     </span>
 
                     <p>
@@ -98,22 +101,25 @@ function SuccessCard({ amount, contact }) {
 
 
 
+
+
                 <div>
                     <span>
-                        Transaction Type
+                        Tipo de Transacção
                     </span>
 
                     <p>
-                        E-Wallet Transfer
+                        Transferência M-Pesa
                     </p>
                 </div>
 
 
 
 
+
                 <div>
                     <span>
-                        Date & Time
+                        Data e Hora
                     </span>
 
                     <p>
@@ -123,27 +129,32 @@ function SuccessCard({ amount, contact }) {
 
 
 
+
+
                 <div>
                     <span>
-                        Transfer Amount
+                        Valor da Transferência
                     </span>
 
                     <p>
-                        ${amount}
+                        MZN {amount}
                     </p>
                 </div>
 
 
 
+
+
                 <div>
                     <span>
-                        Admin Fee
+                        Taxa de Administração
                     </span>
 
                     <p>
-                        $0
+                        MZN 0
                     </p>
                 </div>
+
 
 
                 <hr/>
@@ -152,11 +163,11 @@ function SuccessCard({ amount, contact }) {
                 <div className="total">
 
                     <span>
-                        Total Amount
+                        Valor Total
                     </span>
 
                     <p>
-                        ${amount}
+                        MZN {amount}
                     </p>
 
                 </div>

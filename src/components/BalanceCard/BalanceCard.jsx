@@ -19,7 +19,7 @@ function BalanceCard({ userName = "Kevin Brian", balance = 0, onAction }) {
           <h2 className="greeting-name">{userName}</h2>
         </div>
 
-        <button className="settings-btn" aria-label="Settings">
+        <button className="settings-btn" aria-label="Definições">
           <Settings size={18} />
         </button>
       </div>
@@ -29,13 +29,13 @@ function BalanceCard({ userName = "Kevin Brian", balance = 0, onAction }) {
 
         <div className="balance-row">
           <h1 className="balance-amount">
-            {visible ? `$${formatted}` : "••••••"}
+            {visible ? `MZN ${formatted}` : "••••••"}
           </h1>
 
           <button
             className="eye-btn"
             onClick={() => setVisible(!visible)}
-            aria-label="Toggle balance visibility"
+            aria-label="Alternar visibilidade do saldo"
           >
             {visible ? <Eye size={18} /> : <EyeOff size={18} />}
           </button>
@@ -47,21 +47,21 @@ function BalanceCard({ userName = "Kevin Brian", balance = 0, onAction }) {
           <span className="action-icon">
             <Plus size={20} />
           </span>
-          Top Up
+          Depositar
         </button>
 
         <button className="action-btn" onClick={() => onAction?.("transfer")}>
           <span className="action-icon">
             <ArrowLeftRight size={20} />
           </span>
-          Transfer
+          Transferir
         </button>
 
         <button className="action-btn" onClick={() => onAction?.("withdraw")}>
           <span className="action-icon">
             <ArrowUpFromLine size={20} />
           </span>
-          Withdraw
+          Levantar
         </button>
       </div>
 

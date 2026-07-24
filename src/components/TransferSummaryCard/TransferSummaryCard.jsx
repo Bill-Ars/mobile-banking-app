@@ -5,13 +5,13 @@ function TransferSummaryCard({ amount, contact }) {
     <div className="transfer-summary">
 
       <div className="summary-header">
-        <span>E-Wallet Transfer</span>
-        <h1>${amount}</h1>
+        <span>Transferência M-Pesa</span>
+        <h1>MZN {amount}</h1>
       </div>
 
       <div className="summary-body">
 
-        <h4>Transfer Recipient</h4>
+        <h4>Destinatário da Transferência</h4>
 
         <div className="recipient">
 

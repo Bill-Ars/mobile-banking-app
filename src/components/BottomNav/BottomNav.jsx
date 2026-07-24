@@ -13,14 +13,14 @@ import "./BottomNav.css";
 const navItems = [
   {
     id: "home",
-    label: "Home",
+    label: "Início",
     path: "/home",
     icon: House,
   },
 
   {
     id: "activity",
-    label: "Activity",
+    label: "Actividade",
     path: "/activity",
     icon: ChartNoAxesColumn,
   },
@@ -29,14 +29,14 @@ const navItems = [
 const navItemsRight = [
   {
     id: "inbox",
-    label: "Inbox",
+    label: "Caixa de Entrada",
     path: "/inbox",
     icon: Bell,
   },
 
   {
     id: "profile",
-    label: "Profile",
+    label: "Perfil",
     path: "/profile",
     icon: UserRound,
   },

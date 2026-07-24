@@ -9,11 +9,11 @@ import TransactionItem from "../../components/TransactionItem/TransactionItem";
 import BottomNav from "../../components/BottomNav/BottomNav";
 
 const transactions = [
-  { id: 1, Icon: Car, color: "#3498DB", title: "Transportation", subtitle: "QR code payment", date: "Today, 08:31", amount: -12.71 },
-  { id: 2, Icon: Clapperboard, color: "#8E5CE8", title: "Entertainment", subtitle: "Payment to Mark Jacob", date: "Tue 28, 11:23", amount: -45.00 },
-  { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Food & Drinks", subtitle: "QR code payment", date: "Mon 27, 13:18", amount: -31.24 },
-  { id: 4, Icon: ShoppingBag, color: "#F5A623", title: "Shopping", subtitle: "Bank transfer to InterBank", date: "Mon 27, 10:42", amount: -120.00 },
-  { id: 5, Icon: Shield, color: "#E74C3C", title: "Insurance", subtitle: "Bank transfer to Healthy", date: "Sun 26, 11:07", amount: -55.00 },
+  { id: 1, Icon: Car, color: "#3498DB", title: "Transporte", subtitle: "Pagamento com QR Code", date: "Hoje, 08:31", amount: -12.71 },
+  { id: 2, Icon: Clapperboard, color: "#8E5CE8", title: "Entretenimento", subtitle: "Pagamento a Carlos Mucavele", date: "Ter 28, 11:23", amount: -45.00 },
+  { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Comida & Bebidas", subtitle: "Pagamento com QR Code", date: "Seg 27, 13:18", amount: -31.24 },
+  { id: 4, Icon: ShoppingBag, color: "#F5A623", title: "Compras", subtitle: "Transferência para BIM", date: "Seg 27, 10:42", amount: -120.00 },
+  { id: 5, Icon: Shield, color: "#E74C3C", title: "Seguro", subtitle: "Transferência para Seguradora Moçambique", date: "Dom 26, 11:07", amount: -55.00 },
 ];
 
 function Home() {
@@ -39,8 +39,8 @@ function Home() {
 
         <div className="activity-card">
           <div className="activity-header">
-            <h3>Recent Activity</h3>
-            <Link to="/activity" className="see-all">See All</Link>
+            <h3>Actividade Recente</h3>
+            <Link to="/activity" className="see-all">Ver Tudo</Link>
           </div>
 
           {transactions.map((tx) => (

@@ -9,72 +9,71 @@ import "./EWalletTransfer.css";
 const contacts = [
   {
     id: 1,
-    initials: "AR",
+    initials: "AM",
     color: "#EEF0FF",
-    name: "Antone Robinson",
-    phone: "(214) 271-1763"
+    name: "Ana Macie",
+    phone: "+258 84 123 4567"
   },
   {
     id: 2,
-    initials: "AT",
+    initials: "CM",
     color: "#DDF8F3",
-    name: "Anthony Taylor",
-    phone: "(319) 381-1738"
+    name: "Carlos Mucavele",
+    phone: "+258 82 345 6789"
   },
   {
     id: 3,
-    initials: "AT",
+    initials: "FM",
     color: "#FFF3D6",
-    name: "Aaron Thompson",
-    phone: "(515) 327-4127"
+    name: "Fátima Mahumane",
+    phone: "+258 86 234 5678"
   },
   {
     id: 4,
-    initials: "ER",
+    initials: "EM",
     color: "#FFE5E5",
-    name: "Eli Richards",
-    phone: "(314) 327-4198"
+    name: "Eduardo Manjate",
+    phone: "+258 85 678 9012"
   },
   {
     id: 5,
-    initials: "CC",
+    initials: "LC",
     color: "#E7E9FF",
-    name: "Calvin Cooper",
-    phone: "(314) 327-4198"
+    name: "Lúcia Chissano",
+    phone: "+258 82 789 0123"
   },
   {
     id: 6,
-    initials: "CG",
+    initials: "SN",
     color: "#DDF8F3",
-    name: "Cecilia Green",
-    phone: "(615) 413-9118"
+    name: "Sofia Nhantumbo",
+    phone: "+258 87 901 2345"
   },
   {
     id: 7,
-    initials: "DJ",
+    initials: "JM",
     color: "#FFF3D6",
-    name: "Dale Johnson",
-    phone: "(318) 327-7831"
+    name: "João Matavele",
+    phone: "+258 87 456 7890"
   },
   {
     id: 8,
-    initials: "DY",
+    initials: "PM",
     color: "#FFE5E5",
-    name: "Damian Young",
-    phone: "(324) 321-4482"
+    name: "Paulo Mavota",
+    phone: "+258 86 890 1234"
   },
   {
     id: 9,
-    initials: "DY",
+    initials: "AM",
     color: "#DDF8F3",
-    name: "Diana Young",
-    phone: "(272) 371-7687"
+    name: "Amélia Mondlane",
+    phone: "+258 84 567 8901"
   },
 ];
 
 
 function EWalletTransfer(){
-
   const navigate = useNavigate();
 
   function selectContact(contact){
@@ -89,18 +88,18 @@ function EWalletTransfer(){
         <button className="back-btn" onClick={()=>navigate(-1)}>
           <ArrowLeft size={20}/>
         </button>
-        <h2>E-Wallet Transfer</h2>
+        <h2>Transferência M-Pesa</h2>
       </header>
 
       <div className="search-box">
         <Search size={18}/>
         <input 
-          placeholder="Search contact"
+          placeholder="Pesquisar contacto"
         />
       </div>
 
       <div className="contact-list">
-        <h4>Contact List</h4>
+        <h4>Lista de Contactos</h4>
         {
           contacts.map(contact=>(
             <ContactListItem
@@ -114,6 +113,5 @@ function EWalletTransfer(){
     </div>
   )
 }
-
 
 export default EWalletTransfer;

@@ -36,17 +36,17 @@ function Signup() {
 
       <div className="signup-container">
 
-        <h1>Sign Up</h1>
+        <h1>Criar Conta</h1>
 
         <p>
-          Please fill out the form below to proceed with creating an account.
+          Por favor, preencha o formulário abaixo para criar uma conta.
         </p>
 
         <div className="form-group">
-          <label>Name</label>
+          <label>Nome</label>
           <Input
             type="text"
-            placeholder="Input name"
+            placeholder="Digite o nome"
             value={name}
             onChange={(e) => setName(e.target.value)}
           />
@@ -57,7 +57,7 @@ function Signup() {
           <label>Email</label>
           <Input
             type="email"
-            placeholder="Input email"
+            placeholder="Digite o email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
           />
@@ -65,24 +65,24 @@ function Signup() {
 
 
         <div className="form-group">
-          <label>Phone Number</label>
+          <label>Número de Telefone</label>
           <Input
             type="text"
-            placeholder="Input phone number"
+            placeholder="Digite o número de telefone"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
           />
         </div>
 
         <Button
-          text="Continue"
+          text="Continuar"
           disabled={!isFormValid}
           onClick={handleContinue}
         />
 
         <div className="signup-footer">
-          <span>Already have an account?</span>
-          <Link to="/login">Log In</Link>
+          <span>Já tem uma conta?</span>
+          <Link to="/login">Entrar</Link>
         </div>
 
       </div>

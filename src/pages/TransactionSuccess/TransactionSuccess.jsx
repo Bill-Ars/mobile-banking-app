@@ -11,6 +11,7 @@ import "./TransactionSuccess.css";
 
 
 
+
 function TransactionSuccess(){
 
 
@@ -56,10 +57,12 @@ function TransactionSuccess(){
 
 
 
+
             <SuccessCard
                 amount={amount}
                 contact={state?.contact}
             />
+
 
 
 
@@ -70,7 +73,7 @@ function TransactionSuccess(){
 
                 <Button
 
-                    text="Back to Home"
+                    text="Voltar ao Início"
 
                     onClick={()=>navigate("/home")}
 
@@ -84,11 +87,11 @@ function TransactionSuccess(){
         </div>
 
 
+
     )
 
 
 }
-
 
 
 export default TransactionSuccess;

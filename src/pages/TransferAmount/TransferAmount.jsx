@@ -48,7 +48,7 @@ function TransferAmount() {
           <ArrowLeft size={20} />
         </button>
 
-        <h2>Input Amount</h2>
+        <h2>Digite o Valor</h2>
       </div>
 
       <div className="contact-card">
@@ -66,9 +66,9 @@ function TransferAmount() {
       </div>
 
       <div className="amount">
-        <p>Enter Amount</p>
+        <p>Insira o Valor</p>
 
-        <h1>$ {amount || "0"}</h1>
+        <h1>MZN {amount || "0"}</h1>
       </div>
 
       <NumericKeypad
@@ -78,7 +78,7 @@ function TransferAmount() {
 
       <div className="confirm-button">
         <Button
-          text="Confirm"
+          text="Confirmar"
           disabled={!amount}
           onClick={handleConfirm}
         />

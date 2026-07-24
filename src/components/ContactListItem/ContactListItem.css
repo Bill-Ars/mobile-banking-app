@@ -1,3 +1,5 @@
+
+
 .contact-item{
 
     display:flex;
@@ -12,13 +14,20 @@
     transition:.2s;
 }
 
+
+
+
 .contact-item:last-child{
     border-bottom:none;
 }
 
+
+
 .contact-item:hover{
     background:#fafafa;
 }
+
+
 
 .contact-avatar{
 

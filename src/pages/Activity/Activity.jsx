@@ -8,11 +8,11 @@ import TransactionItem from "../../components/TransactionItem/TransactionItem";
 import BottomNav from "../../components/BottomNav/BottomNav";
 
 const transactions = [
-  { id: 1, Icon: Car, color: "#3498DB", title: "Transportation", subtitle: "QR code payment", date: "29 Jan 2025", type: "Transfer", amount: -12.71 },
-  { id: 2, Icon: Clapperboard, color: "#8E5CE8", title: "Entertainment", subtitle: "Payment to Mark Jacob", date: "28 Jan 2025", type: "Entertainment", amount: -45.00 },
-  { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Food & Drinks", subtitle: "QR code payment", date: "27 Jan 2025", type: "Food & Drinks", amount: -31.24 },
-  { id: 4, Icon: ShoppingBag, color: "#F5A623", title: "Shopping", subtitle: "Bank transfer to InterBank", date: "26 Jan 2025", type: "Shopping", amount: -120.00 },
-  { id: 5, Icon: Shield, color: "#E74C3C", title: "Insurance", subtitle: "Bank transfer to Healthy", date: "26 Jan 2025", type: "Insurance", amount: -55.00 },
+  { id: 1, Icon: Car, color: "#3498DB", title: "Transporte", subtitle: "Pagamento com QR Code", date: "29 Jan 2025", type: "Transferência", amount: -12.71 },
+  { id: 2, Icon: Clapperboard, color: "#8E5CE8", title: "Entretenimento", subtitle: "Pagamento a Carlos Mucavele", date: "28 Jan 2025", type: "Entretenimento", amount: -45.00 },
+  { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Comida & Bebidas", subtitle: "Pagamento com QR Code", date: "27 Jan 2025", type: "Comida & Bebidas", amount: -31.24 },
+  { id: 4, Icon: ShoppingBag, color: "#F5A623", title: "Compras", subtitle: "Transferência para BIM", date: "26 Jan 2025", type: "Compras", amount: -120.00 },
+  { id: 5, Icon: Shield, color: "#E74C3C", title: "Seguro", subtitle: "Transferência para Seguradora Moçambique", date: "26 Jan 2025", type: "Seguro", amount: -55.00 },
 ];
 
 // Get unique dates and types for filters
@@ -47,7 +47,7 @@ function Activity() {
         <button className="back-btn" onClick={() => navigate(-1)}>
           <ArrowLeft size={20} />
         </button>
-        <h2>Activity</h2>
+        <h2>Actividade</h2>
       </div>
 
       <div className="filters">
@@ -56,7 +56,7 @@ function Activity() {
             className="filter-dropdown"
             onClick={() => setOpenFilter(openFilter === "date" ? null : "date")}
           >
-            <span>{selectedDate || "Date"}</span>
+            <span>{selectedDate || "Data"}</span>
             {openFilter === "date" ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
           </div>
           {openFilter === "date" && (
@@ -65,7 +65,7 @@ function Activity() {
                 className="filter-option"
                 onClick={() => { setSelectedDate(null); setOpenFilter(null); }}
               >
-                All Dates
+                Todas as Datas
               </div>
               {uniqueDates.map(date => (
                 <div 
@@ -85,7 +85,7 @@ function Activity() {
             className="filter-dropdown"
             onClick={() => setOpenFilter(openFilter === "type" ? null : "type")}
           >
-            <span>{selectedType || "Type"}</span>
+            <span>{selectedType || "Tipo"}</span>
             {openFilter === "type" ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
           </div>
           {openFilter === "type" && (
@@ -94,7 +94,7 @@ function Activity() {
                 className="filter-option"
                 onClick={() => { setSelectedType(null); setOpenFilter(null); }}
               >
-                All Types
+                Todos os Tipos
               </div>
               {uniqueTypes.map(type => (
                 <div 
@@ -112,7 +112,7 @@ function Activity() {
 
       <div className="activity-content">
         {Object.keys(groupedTransactions).length === 0 ? (
-          <div className="no-transactions">No transactions found</div>
+          <div className="no-transactions">Nenhuma transacção encontrada</div>
         ) : (
           Object.keys(groupedTransactions).map((date) => (
             <div key={date} className="date-group">

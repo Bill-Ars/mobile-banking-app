@@ -15,28 +15,28 @@ function Transfer() {
         <button className="back-btn" onClick={() => navigate(-1)}>
           <ArrowLeft size={20} />
         </button>
-        <h2>Transfer</h2>
+        <h2>Transferência</h2>
       </div>
 
       <div className="transfer-options">
-        <h4>Transfer Option</h4>
+        <h4>Opção de Transferência</h4>
         <div className="options-grid">
           <div className="option-card bank-transfer">
             <Landmark size={24} />
-            <span>Bank Transfer</span>
+            <span>Transferência Bancária</span>
           </div>
           <div 
             className="option-card ewallet-transfer" 
             onClick={() => navigate("/ewallet-transfer")}
           >
             <Wallet size={24} />
-            <span>E-Wallet</span>
+            <span>M-Pesa</span>
           </div>
         </div>
       </div>
 
       <div className="frequently-transferred">
-        <h4>Frequently Transferred</h4>
+        <h4>Contactos Frequentes</h4>
         <div className="contact-list">
           {contacts.slice(0, 3).map((contact) => (
             <ContactListItem

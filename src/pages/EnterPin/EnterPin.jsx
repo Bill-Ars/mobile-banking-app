@@ -48,16 +48,16 @@ function EnterPin() {
 
       <div className="enter-pin-container">
 
-        <h1>Enter PIN</h1>
+        <h1>Digite o PIN</h1>
 
         <p>
-          Please enter your 4-digit PIN to access your account.
+          Por favor, digite o seu PIN de 4 dígitos para aceder à sua conta.
         </p>
 
         <PinDots length={PIN_LENGTH} filledCount={pin.length} error={error} />
 
         {error && (
-          <span className="pin-error">Incorrect PIN. Try again.</span>
+          <span className="pin-error">PIN incorrecto. Tente novamente.</span>
         )}
 
         <NumericKeypad

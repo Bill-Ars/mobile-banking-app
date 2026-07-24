@@ -32,6 +32,7 @@ function TransferReview(){
 
 
 
+
     return(
 
         <div className="transfer-review">
@@ -49,7 +50,7 @@ function TransferReview(){
 
 
                 <h2>
-                    Transfer Review
+                    Revisão de Transferência
                 </h2>
 
 
@@ -64,10 +65,11 @@ function TransferReview(){
 
 
 
+
             <div className="category">
 
                 <h3>
-                    Choose Category
+                    Escolha a Categoria
                 </h3>
 
 
@@ -77,9 +79,10 @@ function TransferReview(){
                     <div className="category-item">
                         🍴
                         <span>
-                            Food & Drinks
+                            Comida & Bebidas
                         </span>
                     </div>
+
 
 
 
@@ -88,10 +91,11 @@ function TransferReview(){
                         🎁
 
                         <span>
-                            Gifts
+                            Presentes
                         </span>
 
                     </div>
+
 
 
 
@@ -100,10 +104,11 @@ function TransferReview(){
                         🧾
 
                         <span>
-                            Bills
+                            Contas
                         </span>
 
                     </div>
+
 
 
 
@@ -112,7 +117,7 @@ function TransferReview(){
                         🚗
 
                         <span>
-                            Transportation
+                            Transporte
                         </span>
 
                     </div>
@@ -123,7 +128,7 @@ function TransferReview(){
                         🎮
 
                         <span>
-                            Entertainment
+                            Entretenimento
                         </span>
 
                     </div>
@@ -141,7 +146,7 @@ function TransferReview(){
 
                 <Button
 
-                text="Confirm Transfer"
+                text="Confirmar Transferência"
 
                 onClick={handleConfirm}
 

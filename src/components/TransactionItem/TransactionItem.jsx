@@ -29,7 +29,7 @@ function TransactionItem({ Icon, color, title, subtitle, date, amount }) {
           isNegative ? "negative" : "positive"
         }`}
       >
-        {isNegative ? "-" : "+"}${formatted}
+        {isNegative ? "-" : "+"}MZN {formatted}
       </span>
 
     </div>
