@@ -7,8 +7,8 @@ import Header from "../../components/Header/Header";
 import PinDots from "../../components/PinDots/PinDots";
 import NumericKeypad from "../../components/NumericKeypad/NumericKeypad";
 
-const PIN_LENGTH = 4;
-const CORRECT_PIN = "1234";
+const PIN_LENGTH = 6;
+const CORRECT_PIN = "123456";
 
 function EnterPin() {
   const [pin, setPin] = useState("");
@@ -43,30 +43,32 @@ function EnterPin() {
 
   return (
     <div className="enter-pin">
-
       <Header />
 
       <div className="enter-pin-container">
-
-        <h1>Digite o PIN</h1>
+        <h1>Autentique-se!</h1>
 
         <p>
-          Por favor, digite o seu PIN de 4 dígitos para aceder à sua conta.
+          Por favor, digite o seu PIN para aceder à sua conta de forma segura.
         </p>
 
-        <PinDots length={PIN_LENGTH} filledCount={pin.length} error={error} />
+        <PinDots
+          length={PIN_LENGTH}
+          filledCount={pin.length}
+          error={error}
+        />
 
         {error && (
-          <span className="pin-error">PIN incorrecto. Tente novamente.</span>
+          <span className="pin-error">
+            PIN incorreto. Tente novamente.
+          </span>
         )}
 
         <NumericKeypad
           onKeyPress={handleKeyPress}
           onBackspace={handleBackspace}
         />
-
       </div>
-
     </div>
   );
 }

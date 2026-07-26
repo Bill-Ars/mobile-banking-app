@@ -15,7 +15,7 @@ function Signup() {
   const [phone, setPhone] = useState("");
 
 
-  const navigate = useNavigate();
+  const navigate = new useNavigate();
 
   const isFormValid =
     name.trim().length > 0 &&

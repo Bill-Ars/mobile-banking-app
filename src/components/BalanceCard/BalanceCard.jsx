@@ -15,13 +15,15 @@ function BalanceCard({ userName = "Kevin Brian", balance = 0, onAction }) {
 
       <div className="balance-top">
         <div>
-          <span className="greeting-label">Bom dia,</span>
+          <span className="greeting-label">Ola,</span>
           <h2 className="greeting-name">{userName}</h2>
         </div>
+
 
         <button className="settings-btn" aria-label="Definições">
           <Settings size={18} />
         </button>
+ 
       </div>
 
       <div className="balance-section">

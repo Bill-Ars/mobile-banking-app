@@ -8,14 +8,21 @@ import ServiceGrid from "../../components/ServiceGrid/ServiceGrid";
 import TransactionItem from "../../components/TransactionItem/TransactionItem";
 import BottomNav from "../../components/BottomNav/BottomNav";
 
+
+
 const transactions = [
-  { id: 1, Icon: Car, color: "#3498DB", title: "Transporte", subtitle: "Pagamento com QR Code", date: "Hoje, 08:31", amount: -12.71 },
+  { id: 1, Icon: Car, color: "#3498DB", title: "Transporte", subtitle: "Pagamento com QR Code", date: "Hoje, 08:31", amount: -27 },
 
   { id: 2, Icon: Clapperboard, color: "#8E5CE8", title: "Entretenimento", subtitle: "Pagamento a Carlos Mucavele", date: "Ter 28, 11:23", amount: -45.00 },
-  { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Comida & Bebidas", subtitle: "Pagamento com QR Code", date: "Seg 27, 13:18", amount: -31.24 },
+  { id: 3, Icon: UtensilsCrossed, color: "#F5A623", title: "Comida & Bebidas", subtitle: "Pagamento com QR Code", date: "Seg 27, 13:18", amount: -200.24 },
   { id: 4, Icon: ShoppingBag, color: "#F5A623", title: "Compras", subtitle: "Transferência para BIM", date: "Seg 27, 10:42", amount: -120.00 },
   { id: 5, Icon: Shield, color: "#E74C3C", title: "Seguro", subtitle: "Transferência para Seguradora Moçambique", date: "Dom 26, 11:07", amount: -55.00 },
 ];
+
+
+
+
+
 
 function Home() {
   const navigate = useNavigate();
@@ -36,7 +43,7 @@ function Home() {
   return (
     <div className="home">
 
-      <BalanceCard userName="Bill Arsenio!" balance={36732.51} onAction={handleAction} />
+      <BalanceCard userName="Bill Arsenio!" balance={70732.51} onAction={handleAction} />
 
       <div className="home-content">
 

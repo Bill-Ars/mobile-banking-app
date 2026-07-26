@@ -22,7 +22,9 @@ const uniqueTypes = [...new Set(transactions.map(tx => tx.type))];
 function Activity() {
   const navigate = useNavigate();
   const [openFilter, setOpenFilter] = useState(null); // "date" or "type" or null
+
   const [selectedDate, setSelectedDate] = useState(null);
+
   const [selectedType, setSelectedType] = useState(null);
 
   // Filter transactions
@@ -45,7 +47,7 @@ function Activity() {
     <div className="activity">
       <div className="activity-header">
         <button className="back-btn" onClick={() => navigate(-1)}>
-          <ArrowLeft size={20} />
+          <ArrowLeft size={20} color="black" />
         </button>
         <h2>Actividade</h2>
       </div>

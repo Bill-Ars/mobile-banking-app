@@ -1,6 +1,6 @@
 import "./PinDots.css";
 
-function PinDots({ length = 4, filledCount }) {
+function PinDots({ length = 6, filledCount = 0 }) {
   return (
     <div className="pin-dots">
       {Array.from({ length }).map((_, index) => (

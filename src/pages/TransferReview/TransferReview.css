@@ -59,19 +59,29 @@
     background: white;
 }
 
+
+
 .category-item:hover {
     border-color: #008f83;
     transform: translateY(-2px);
 }
+
+
 
 .category-item.active {
     border: 2px solid #008f83;
     background: rgba(0, 143, 131, .08);
 }
 
+
+
+
 .category-icon {
     font-size: 1.6rem;
 }
+
+
+
 
 .review-button {
     margin: 30px 20px;
