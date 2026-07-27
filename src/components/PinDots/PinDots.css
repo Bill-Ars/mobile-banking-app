@@ -19,6 +19,8 @@
     transition: background .2s ease;
 }
 
+
+
 .pin-dot.filled {
     background: var(--primary);
 }

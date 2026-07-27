@@ -3,6 +3,8 @@ import { Routes, Route } from "react-router-dom";
 import Signup from "../pages/Signup/Signup";
 import Login from "../pages/Login/Login";
 import EnterPin from "../pages/EnterPin/EnterPin";
+
+
 import Home from "../pages/Home/Home";
 import Activity from "../pages/Activity/Activity";
 

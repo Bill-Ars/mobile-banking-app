@@ -12,6 +12,7 @@
     align-items: center;
     gap: 16px;
     color: #125026;
+    height: 50px;
 }
 
 .transfer-header h2 {

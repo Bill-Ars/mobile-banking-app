@@ -1,7 +1,7 @@
 .home {
     min-height: 100vh;
-    padding-bottom: 90px;
-    background: var(--gray-100);
+    padding-bottom: 80px;
+    background: white;
     position: relative;
 }
 
@@ -22,15 +22,20 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     margin-bottom: 10px;
+    background-color: rgb(23, 23, 143);
+   
 }
+
+
 
 .activity-header h3 {
     font-size: 1rem;
     font-weight: 700;
     color: var(--text);
 }
+
+
 
 .see-all {
     font-size: 0.8rem;

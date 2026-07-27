@@ -1,14 +1,14 @@
 import "./PinDots.css";
 
-function PinDots({ length = 6, filledCount = 0 }) {
+function PinDots({ filledCount }) {
   return (
     <div className="pin-dots">
-      {Array.from({ length }).map((_, index) => (
-        <div
-          key={index}
-          className={`pin-dot ${index < filledCount ? "filled" : ""}`}
-        />
-      ))}
+      <div className={filledCount >= 1 ? "pin-dot filled" : "pin-dot"}></div>
+      <div className={filledCount >= 2 ? "pin-dot filled" : "pin-dot"}></div>
+      <div className={filledCount >= 3 ? "pin-dot filled" : "pin-dot"}></div>
+      <div className={filledCount >= 4 ? "pin-dot filled" : "pin-dot"}></div>
+      <div className={filledCount >= 5 ? "pin-dot filled" : "pin-dot"}></div>
+      <div className={filledCount >= 6 ? "pin-dot filled" : "pin-dot"}></div>
     </div>
   );
 }

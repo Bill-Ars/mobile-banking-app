@@ -1,4 +1,5 @@
 import { useState } from "react";
+
 import { Link, useNavigate } from "react-router-dom";
 
 import "./Signup.css";
@@ -38,9 +39,16 @@ function Signup() {
 
         <h1>Sign Up</h1>
 
+
+
         <p>
           Please fill out the form below to proceed with creating an account.
         </p>
+
+
+
+
+
 
         <div className="form-group">
           <label>Name</label>
@@ -51,6 +59,8 @@ function Signup() {
             onChange={(e) => setName(e.target.value)}
           />
         </div>
+
+        
 
 
         <div className="form-group">
@@ -83,7 +93,11 @@ function Signup() {
         <div className="signup-footer">
           <span>Already have an account?</span>
           <Link to="/login">Log In</Link>
+
         </div>
+
+
+
 
       </div>
 

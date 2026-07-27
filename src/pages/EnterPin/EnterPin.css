@@ -1,7 +1,13 @@
+
+
+
 .enter-pin {
     min-height: 100vh;
     background-color: #f4f4f4;
 }
+
+
+
 
 .enter-pin-container {
     width: 100%;
@@ -9,12 +15,17 @@
     text-align: center;
 }
 
+
+
+
 .enter-pin-container h1 {
     margin-bottom: 10px;
     font-size: 2rem;
     font-weight: 700;
     color: #222;
 }
+
+
 
 .enter-pin-container p {
     margin-bottom: 20px;

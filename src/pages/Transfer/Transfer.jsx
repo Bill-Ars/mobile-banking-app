@@ -7,26 +7,51 @@ import contacts from "../../data/contacts";
 import ContactListItem from "../../components/ContactListItem/ContactListItem";
 
 function Transfer() {
+
+
   const navigate = useNavigate();
+
+
+
+
 
   return (
     <div className="transfer">
+
       <div className="transfer-header">
-        <button className="back-btn" onClick={() => navigate(-1)}>
-          <ArrowLeft size={20} color="#111827" />
-        </button>
+  
+      
         <h2>Transfer</h2>
+
+        <button className="back-btn" onClick={() => navigate(-1)}>
+
+          <ArrowLeft    size={20} color="#111827"   />
+
+        </button>
+
+       
       </div>
+
+
 
       <div className="transfer-options">
         <h4>Transfer Option</h4>
         <div className="options-grid">
+
+
           <div className="option-card bank-transfer">
+
             <span className="option-icon-box">
               <Landmark size={22} />
             </span>
-            <span className="option-label">Bank Transfer</span>
+
+
+            <span className="option-label">Transferencia bancaria
+            </span>
+            
           </div>
+
+
 
           <div
             className="option-card ewallet-transfer"
@@ -39,6 +64,8 @@ function Transfer() {
           </div>
         </div>
       </div>
+
+
 
       <div className="frequently-transferred">
         <h4>Frequently Transferred</h4>
@@ -55,5 +82,9 @@ function Transfer() {
     </div>
   );
 }
+
+
+
+
 
 export default Transfer;

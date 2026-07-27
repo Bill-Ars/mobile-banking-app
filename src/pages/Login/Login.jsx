@@ -37,8 +37,17 @@ function Login() {
 
 
         <p>
-          <strong>Please enter your phone number to proceed with logging into the app.</strong>
+
+          <strong>
+            
+            Please enter your phone number to proceed with logging into the app.
+
+          </strong>
+
         </p>
+
+
+       
 
 
         <div className="form-group">
