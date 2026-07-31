@@ -5,41 +5,49 @@
     position: relative;
 }
 
+
+
+
 .home-content {
     padding: 0 20px 20px;
 }
 
-.activity-card {
-    background: var(--white);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow);
-
-    padding: 18px;
-    margin-top: 20px;
-}
-
-.activity-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 10px;
-    background-color: rgb(23, 23, 143);
-   
-}
 
 
 
-.activity-header h3 {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text);
-}
+
+    .activity-card {
+        background: rgb(204, 195, 203);
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow);
+
+        padding: 18px;
+        margin-top: 20px;
+    }
 
 
 
-.see-all {
-    font-size: 0.8rem;
-    color: var(--primary);
-    font-weight: 600;
-    cursor: pointer;
-}
+    .activity-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+        background-color: rgb(23, 23, 143);
+        border-radius: 20px;
+    }
+
+
+    .activity-header h3 {
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--text);
+    }
+
+
+
+    .see-all {
+        font-size: 0.8rem;
+        color: var(--primary);
+        font-weight: 600;
+        cursor: pointer;
+    }

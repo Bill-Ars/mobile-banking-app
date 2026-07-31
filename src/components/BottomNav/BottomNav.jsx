@@ -10,71 +10,67 @@ import {
 
 import "./BottomNav.css";
 
-const navItems = [
-  {
-    id: "home",
-    label: "Início",
-    path: "/home",
-    icon: House,
-  },
-
-  {
-    id: "activity",
-    label: "Actividade",
-    path: "/activity",
-    icon: ChartNoAxesColumn,
-  },
-];
-
-const navItemsRight = [
-  {
-    id: "inbox",
-    label: "Caixa de Entrada",
-    path: "/inbox",
-    icon: Bell,
-  },
-
-  {
-    id: "profile",
-    label: "Perfil",
-    path: "/profile",
-    icon: UserRound,
-  },
-];
-
 function BottomNav() {
   const location = useLocation();
-
-  const renderItem = (item) => {
-    const Icon = item.icon;
-
-    return (
-      <Link
-        key={item.id}
-        to={item.path}
-        className={`nav-item ${
-          location.pathname === item.path ? "active" : ""
-        }`}
-      >
-        <Icon size={22} />
-
-        <span className="nav-label">
-          {item.label}
-        </span>
-      </Link>
-    );
-  };
 
   return (
     <nav className="bottom-nav">
 
-      {navItems.map(renderItem)}
+      <Link
+        to="/home"
+        className={
+          location.pathname === "/home"
+            ? "nav-item active"
+            : "nav-item"
+        }
+      >
+        <House size={22} />
+        <span className="nav-label">Início</span>
+      </Link>
+
+      <Link
+        to="/activity"
+        className={
+          location.pathname === "/activity"
+            ? "nav-item active"
+            : "nav-item"
+        }
+      >
+        <ChartNoAxesColumn size={22} />
+        <span className="nav-label">Actividade</span>
+      </Link>
+
+
 
       <Link to="/transfer" className="nav-fab">
         <ArrowRightLeft size={26} />
       </Link>
 
-      {navItemsRight.map(renderItem)}
+
+
+      <Link
+        to="/inbox"
+        className={
+          location.pathname === "/inbox"
+            ? "nav-item active"
+            : "nav-item"
+        }
+      >
+        <Bell size={22} />
+        <span className="nav-label">Caixa de Entrada</span>
+      </Link>
+
+      <Link
+        to="/profile"
+        className={
+          location.pathname === "/profile"
+            ? "nav-item active"
+            : "nav-item"
+        }
+      >
+        <UserRound size={22} />
+        <span className="nav-label">Perfil</span>
+      </Link>
 
     </nav>
   );

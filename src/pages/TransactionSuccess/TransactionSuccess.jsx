@@ -1,97 +1,52 @@
 import { useLocation, useNavigate } from "react-router-dom";
-import { MoreVertical, X } from "lucide-react";
-
+import { X } from "lucide-react";
 
 import Button from "../../components/Button/Button";
-
 import SuccessCard from "../../components/SuccessCard/SuccessCard";
-
 
 import "./TransactionSuccess.css";
 
+function TransactionSuccess() {
+
+  const navigate = useNavigate();
+
+  const { state } = useLocation();
+
+  const amount = state?.amount || 0;
+  const contact = state?.contact;
+  const category = state?.category || "Presentes";
 
 
+  return (
+    <div className="transaction-success">
 
-function TransactionSuccess(){
+      <header className="success-header">
 
+        <button onClick={() => navigate(-1)}>
+          <X size={20} />
+        </button>
 
-    const navigate = useNavigate();
-
-
-    const {state} = useLocation();
-
-
-
-    const amount = state?.amount || 0;
+      </header>
 
 
+      <SuccessCard
+        amount={amount}
+        contact={contact}
+        category={category}
+      />
 
 
-    return(
+      <div className="success-button">
 
+        <Button
+          text="Voltar ao Início"
+          onClick={() => navigate("/home")}
+        />
 
-        <div className="transaction-success">
+      </div>
 
-
-
-            <header className="success-header">
-
-
-                <button
-                onClick={()=>navigate(-1)}
-                >
-
-                    <X size={20}/>
-
-                </button>
-
-
-
-                <MoreVertical size={22}/>
-
-
-
-            </header>
-
-
-
-
-
-
-            <SuccessCard
-                amount={amount}
-                contact={state?.contact}
-            />
-
-
-
-
-
-
-            <div className="success-button">
-
-
-                <Button
-
-                    text="Voltar ao Início"
-
-                    onClick={()=>navigate("/home")}
-
-                />
-
-
-            </div>
-
-
-
-        </div>
-
-
-
-    )
-
-
+    </div>
+  );
 }
-
 
 export default TransactionSuccess;

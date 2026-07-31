@@ -18,12 +18,12 @@ function BalanceCard({ userName, balance, onAction }) {
 
       <div className="balance-top">
         <div>
-          <span className="greeting-label">Olá,</span>
+          <span className="greeting-label">Hello,</span>
           <h2 className="greeting-name">{userName}</h2>
         </div>
 
         <button className="settings-btn">
-          <Settings size={18} />
+          <Settings size={20} />
         </button>
       </div>
 
@@ -31,16 +31,19 @@ function BalanceCard({ userName, balance, onAction }) {
         <span className="balance-label">Saldo</span>
 
         <div className="balance-row">
+
           <h1 className="balance-amount">
-            {visible ? `MZN ${balance}` : "-ocultado-"}
+            {visible ? `MZN ${balance}` : "**********"}
           </h1>
 
           <button
             className="eye-btn"
-            onClick={() => setVisible(!visible)}
-          >
+            onClick={() => setVisible(!visible)}>
+
             {visible ? <Eye size={18} /> : <EyeOff size={18} />}
+
           </button>
+
         </div>
       </div>
 
@@ -48,11 +51,15 @@ function BalanceCard({ userName, balance, onAction }) {
 
         <button
           className="action-btn"
-          onClick={() => onAction("topup")}
+          onClick={() => onAction("depositar")}
         >
           <Plus size={20} />
           Depositar
         </button>
+
+
+        
+
 
         <button
           className="action-btn"
@@ -62,13 +69,16 @@ function BalanceCard({ userName, balance, onAction }) {
           Transferir
         </button>
 
+
+
         <button
           className="action-btn"
-          onClick={() => onAction("withdraw")}
+          onClick={() => onAction("levantar")}
         >
           <ArrowUpFromLine size={20} />
           Levantar
         </button>
+
 
       </div>
 

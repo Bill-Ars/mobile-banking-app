@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
+
 import {
   ArrowLeft,
   UtensilsCrossed,
@@ -14,102 +15,133 @@ import TransferSummaryCard from "../../components/TransferSummaryCard/TransferSu
 
 import "./TransferReview.css";
 
-const categories = [
-  {
-    id: 1,
-    icon: UtensilsCrossed,
-    name: "Comida & Bebidas",
-  },
-  {
-    id: 2,
-    icon: Gift,
-    name: "Presentes",
-  },
-  {
-    id: 3,
-    icon: Receipt,
-    name: "Contas",
-  },
-  {
-    id: 4,
-    icon: Car,
-    name: "Transporte",
-  },
-  {
-    id: 5,
-    icon: Gamepad2,
-    name: "Entretenimento",
-  },
-];
-
 function TransferReview() {
+
   const navigate = useNavigate();
   const { state } = useLocation();
 
-  const amount = state?.amount || 0;
+  const [category, setCategory] = useState("Presentes");
 
-  const [selectedCategory, setSelectedCategory] = useState(2);
+  const amount = state?.amount || 0;
+  const contact = state?.contact;
+
 
   function handleConfirm() {
-  const category = categories.find((item) => item.id === selectedCategory);
 
-  navigate("/transaction-success", {
-    state: {
-      amount,
-      contact: state?.contact,
-      category: { id: category.id, name: category.name }, // sem o icon
-    },
-  });
-}
+    navigate("/transaction-success", {
+      state: {
+        amount: amount,
+        contact: contact,
+        category: category,
+      },
+    });
+
+  }
+
 
   return (
     <div className="transfer-review">
-      <header className="review-header">
+
+      <div className="review-header">
+
         <button onClick={() => navigate(-1)}>
           <ArrowLeft size={20} />
         </button>
 
         <h2>Revisão de Transferência</h2>
-      </header>
+
+      </div>
+
 
       <TransferSummaryCard
         amount={amount}
-        contact={state?.contact}
+        contact={contact}
       />
 
+
       <div className="category">
+
         <h3>Escolha a Categoria</h3>
 
+
         <div className="category-grid">
-          {categories.map((category) => {
-            const Icon = category.icon;
 
-            return (
-              <div
-                key={category.id}
-                className={`category-item ${
-                  selectedCategory === category.id ? "active" : ""
-                }`}
-                onClick={() => setSelectedCategory(category.id)}
-              >
-                <Icon
-                  size={26}
-                  className="category-icon"
-                />
+          <button
+            className={
+              category === "Comida & Bebidas"
+                ? "category-item active"
+                : "category-item"
+            }
+            onClick={() => setCategory("Comida & Bebidas")}
+          >
+            <UtensilsCrossed size={26} />
+            <span>Comida & Bebidas</span>
+          </button>
 
-                <span>{category.name}</span>
-              </div>
-            );
-          })}
+
+          <button
+            className={
+              category === "Presentes"
+                ? "category-item active"
+                : "category-item"
+            }
+            onClick={() => setCategory("Presentes")}
+          >
+            <Gift size={26} />
+            <span>Presentes</span>
+          </button>
+
+
+          <button
+            className={
+              category === "Contas"
+                ? "category-item active"
+                : "category-item"
+            }
+            onClick={() => setCategory("Contas")}
+          >
+            <Receipt size={26} />
+            <span>Contas</span>
+          </button>
+
+
+          <button
+            className={
+              category === "Transporte"
+                ? "category-item active"
+                : "category-item"
+            }
+            onClick={() => setCategory("Transporte")}
+          >
+            <Car size={26} />
+            <span>Transporte</span>
+          </button>
+
+
+          <button
+            className={
+              category === "Entretenimento"
+                ? "category-item active"
+                : "category-item"
+            }
+            onClick={() => setCategory("Entretenimento")}
+          >
+            <Gamepad2 size={26} />
+            <span>Entretenimento</span>
+          </button>
 
         </div>
+
       </div>
 
+
       <div className="review-button">
+
         <Button
           text="Confirmar Transferência"
           onClick={handleConfirm}
         />
+
       </div>
 
     </div>

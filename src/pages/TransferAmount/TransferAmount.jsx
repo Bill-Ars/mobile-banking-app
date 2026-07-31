@@ -11,20 +11,30 @@ function TransferAmount() {
   const navigate = useNavigate();
   const { state: contact } = useLocation();
 
+
+
+
   if (!contact) {
     navigate(-1);
     return null;
   }
 
+
+
   const [amount, setAmount] = useState("");
+
 
   function handleKeyPress(key) {
     setAmount((prev) => prev + key);
   }
 
+
+
   function handleBackspace() {
     setAmount((prev) => prev.slice(0, -1));
   }
+
+
 
   function handleConfirm() {
     if (!amount) return;
@@ -36,6 +46,8 @@ function TransferAmount() {
       },
     });
   }
+
+
 
   return (
     <div className="transfer-amount">
@@ -65,6 +77,8 @@ function TransferAmount() {
         </div>
       </div>
 
+
+
       <div className="amount">
         <p>Insira o Valor</p>
 
@@ -88,3 +102,5 @@ function TransferAmount() {
 }
 
 export default TransferAmount;
+
+

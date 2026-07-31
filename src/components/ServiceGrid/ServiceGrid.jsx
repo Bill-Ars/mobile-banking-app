@@ -1,43 +1,139 @@
-import { Zap, FileText, CreditCard, Droplet, GraduationCap, Wifi, Shield, MoreHorizontal } from "lucide-react";
+import {
+  Zap,
+  FileText,
+  CreditCard,
+  Droplet,
+  GraduationCap,
+  Wifi,
+  Shield,
+  MoreHorizontal,
+} from "lucide-react";
+
 import "./ServiceGrid.css";
 
-const services = [
-  { id: "electricity", label: "Electricidade", Icon: Zap, color: "#F5A623" },
-  { id: "bills", label: "Contas", Icon: FileText, color: "#E24C7A" },
-  { id: "credit", label: "Crédito", Icon: CreditCard, color: "#8E5CE8" },
-  { id: "water", label: "Água", Icon: Droplet, color: "#3498DB" },
-  { id: "education", label: "Educação", Icon: GraduationCap, color: "#2ECC71" },
-  { id: "internet", label: "Internet", Icon: Wifi, color: "#F5A623" },
-  { id: "insurance", label: "Seguro", Icon: Shield, color: "#E74C3C" },
-  { id: "more", label: "Mais", Icon: MoreHorizontal, color: "#7F8C8D" },
-];
-
-function ServiceGrid({ onServiceClick }) {
+function ServiceGrid() {
   return (
     <div className="service-card">
+
       <h3 className="service-title">Serviços</h3>
 
       <div className="service-grid">
-        {services.map((service) => {
-          const { Icon } = service;
 
-          return (
-            <button
-              key={service.id}
-              className="service-item"
-              onClick={() => onServiceClick?.(service.id)}
-            >
-              <span
-                className="service-icon"
-                style={{ background: `${service.color}22`, color: service.color }}
-              >
-                <Icon size={20} />
-              </span>
-              <span className="service-label">{service.label}</span>
-            </button>
-          );
-        })}
+
+        {/* primeiro servico */}
+
+        <button className="service-item">
+          
+          
+          <span
+            className="service-icon"
+            style={{ background: "#1a0b4222", color: "#F5A623" }}
+          >
+            <Zap size={20} />
+          </span>
+          <span className="service-label">Electricidade</span>
+        </button>
+
+
+
+
+          {/* segundo servico */}
+
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#E24C7A22", color: "#139634" }}
+          >
+            <FileText size={20} />
+          </span>
+          <span className="service-label">Contas</span>
+        </button>
+
+
+
+
+          {/* terceiro servico */}
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#8E5CE822", color: "#8E5CE8" }}
+          >
+            <CreditCard size={20} />
+          </span>
+          <span className="service-label">Crédito</span>
+        </button>
+
+
+
+
+          {/* quarto servico */}
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#3498DB22", color: "#3498DB" }}
+          >
+            <Droplet size={20} />
+          </span>
+          <span className="service-label">Água</span>
+        </button>
+
+
+
+        {/* quinto servico */}
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#2ECC7122", color: "#2ECC71" }}
+          >
+            <GraduationCap size={20} />
+          </span>
+          <span className="service-label">Educação</span>
+        </button>
+
+
+
+
+        {/* sexto servico */}
+
+
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#F5A62322", color: "#F5A623" }}
+          >
+            <Wifi size={20} />
+          </span>
+          <span className="service-label">Internet</span>
+        </button>
+
+
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#E74C3C22", color: "#E74C3C" }}
+          >
+            <Shield size={20} />
+          </span>
+          <span className="service-label">Seguro</span>
+        </button>
+
+
+
+
+
+        <button className="service-item">
+          <span
+            className="service-icon"
+            style={{ background: "#7F8C8D22", color: "#7F8C8D" }}
+          >
+            <MoreHorizontal size={20} />
+          </span>
+          <span className="service-label">Mais</span>
+        </button>
+
+
       </div>
+
     </div>
   );
 }

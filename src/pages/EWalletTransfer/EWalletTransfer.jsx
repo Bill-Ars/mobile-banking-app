@@ -84,13 +84,18 @@ function EWalletTransfer(){
     });
   }
 
+
+
+
   return (
     <div className="ewallet-transfer">
+      
+      
       <header className="ewallet-header">
         <button className="back-btn" onClick={()=>navigate(-1)}>
           <ArrowLeft size={20}/>
         </button>
-        <h2>Transferência M-Pesa</h2>
+        <h2>Carteira movel</h2>
       </header>
 
       <div className="search-box">
@@ -100,8 +105,9 @@ function EWalletTransfer(){
         />
       </div>
 
+
       <div className="contact-list">
-        <h4>Lista de Contactos</h4>
+        <h4>Contactos</h4>
         {
           contacts.map(contact=>(
             <ContactListItem

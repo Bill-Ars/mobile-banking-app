@@ -1,3 +1,4 @@
+
 .transaction-success{
 
 
@@ -11,13 +12,14 @@
 
 
 
+
 .success-header{
 
 
-    height:70px;
+    height:180px;
 
 
-    background:white;
+    background:rgb(11, 122, 85);
 
 
     display:flex;

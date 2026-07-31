@@ -4,16 +4,19 @@
     margin:20px;
 
 
-    background:white;
+    background:rgb(161, 204, 188);
 
 
     border-radius:15px;
 
 
     padding:25px;
+    
 
 
     text-align:center;
+
+    margin-top: -50px;
 
 
 }
@@ -47,6 +50,7 @@
 
 
     align-items:center;
+    
 
 
 }

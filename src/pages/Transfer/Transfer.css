@@ -5,21 +5,29 @@
     background: #dde0de;
 }
 
+
+
+
 .transfer-header {
-    margin: 15px 19px 30px;
+    margin: 15px 19px px;
     padding: 20px 15px;
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 20px;
     color: #125026;
     height: 50px;
 }
+
+
+
 
 .transfer-header h2 {
     font-size: 1.1rem;
     font-weight: 600;
     color: #0d5c63;
 }
+
+
 
 .back-btn {
     width: 38px;
@@ -33,6 +41,8 @@
     cursor: pointer;
 }
 
+
+
 .transfer-options {
     margin: 20px;
     background: white;
@@ -41,6 +51,10 @@
     box-shadow: var(--shadow);
 }
 
+
+
+
+
 .transfer-options h4 {
     font-size: 1rem;
     margin-bottom: 15px;
@@ -48,11 +62,14 @@
     font-weight: 600;
 }
 
+
 .options-grid {
     display: flex;
     flex-direction: row;
     gap: 12px;
 }
+
+
 
 .option-card {
     box-sizing: border-box;
@@ -67,9 +84,13 @@
     transition: transform 0.2s;
 }
 
+
+
 .option-card:hover {
     transform: translateY(-2px);
 }
+
+
 
 .option-icon-box {
     width: 34px;
@@ -82,19 +103,28 @@
     color: white;
 }
 
+
+
+
 .option-label {
     font-size: 0.85rem;
     font-weight: 600;
     color: white;
 }
 
+
+
 .bank-transfer {
     background: linear-gradient(145deg, #0d5c63, #1ca39f);
 }
 
+
+
 .ewallet-transfer {
     background: linear-gradient(145deg, #160eb4, #6366f1);
 }
+
+
 
 .frequently-transferred {
     margin: 0 20px 20px;
@@ -104,6 +134,8 @@
     box-shadow: var(--shadow);
 }
 
+
+
 .frequently-transferred h4 {
     font-size: 0.95rem;
     margin-bottom: 10px;
@@ -111,6 +143,9 @@
     font-weight: 600;
 }
 
+
+
 .contact-list {
     margin-top: 8px;
 }
+

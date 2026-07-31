@@ -1,15 +1,8 @@
 .balance-card {
-    background: linear-gradient(
-        160deg,
-        #0d5c63,
-        #1ca39f
-    );
-
+    background: linear-gradient(160deg, #0d5c63, #7d9204);
     padding: 24px 20px 28px;
-
-    color: var(--white);
-
-    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    color: rgb(34, 15, 78);
+    border-radius: 0 0 20px 20px;
 }
 
 .balance-top {
@@ -22,12 +15,14 @@
     font-size: 0.8rem;
     opacity: 0.85;
     display: block;
+    color: white;
 }
 
 .greeting-name {
     font-size: 1.15rem;
     font-weight: 700;
     margin-top: 2px;
+    color: white;
 }
 
 .settings-btn {
@@ -47,6 +42,8 @@
 
 .balance-section {
     margin-top: 24px;
+    color: white;
+    font-size: 12px;
 }
 
 .balance-label {
@@ -60,11 +57,13 @@
     gap: 10px;
 
     margin-top: 4px;
+    
 }
 
 .balance-amount {
     font-size: 1.9rem;
-    font-weight: 700;
+    font-weight: 600;
+    font-size: 20px;
 }
 
 .eye-btn {
@@ -102,6 +101,7 @@
 
     cursor: pointer;
 }
+
 
 .action-icon {
     display: flex;

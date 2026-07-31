@@ -1,6 +1,6 @@
 import { useNavigate, Link } from "react-router-dom";
 import {
-  Car,
+  Van,
   Clapperboard,
   UtensilsCrossed,
   ShoppingBag,
@@ -14,30 +14,53 @@ import ServiceGrid from "../../components/ServiceGrid/ServiceGrid";
 import TransactionItem from "../../components/TransactionItem/TransactionItem";
 import BottomNav from "../../components/BottomNav/BottomNav";
 
+
+
+
 function Home() {
+
+
   const navigate = useNavigate();
 
   const handleAction = (action) => {
     if (action === "transfer") {
       navigate("/transfer");
     }
+
+
+    {/*  Outras funcoes de operacao de depositar e kevantar a aintegrar aqui futuramente */}
+
+
+
+
+
+
   };
+
+
+
+
 
   return (
     <div className="home">
 
+
+
       <BalanceCard
-        userName="Bill Arsenio!"
-        balance={70732.51}
-        onAction={handleAction}
+          userName="Valerie!"
+          balance={70732.51}
+          onAction={handleAction}
       />
 
 
       <div className="home-content">
 
+
         <ServiceGrid />
 
         <div className="activity-card">
+
+
           <div className="activity-header">
             <h3>Actividade Recente</h3>
 
@@ -49,14 +72,19 @@ function Home() {
 
 
 
+
           <TransactionItem
-            Icon={Car}
-            color="#3498DB"
+            Icon={Van}
+            color="#57831e"
             title="Transporte"
             subtitle="Pagamento com QR Code"
             date="Hoje, 08:31"
-            amount={-27}
+            amount={300}
           />
+
+
+
+
 
 
           <TransactionItem
@@ -70,14 +98,18 @@ function Home() {
 
 
 
+
+
           <TransactionItem
             Icon={UtensilsCrossed}
             color="#F5A623"
             title="Comida & Bebidas"
             subtitle="Pagamento com QR Code"
             date="Seg 27, 13:18"
-            amount={-200.24}
+            amount={-200}
           />
+
+
 
 
 
@@ -91,9 +123,13 @@ function Home() {
           />
 
 
+
+
+
+
           <TransactionItem
             Icon={Shield}
-            color="#E74C3C"
+            color="#0c573e"
             title="Seguro"
             subtitle="Transferência para Seguradora Moçambique"
             date="Dom 26, 11:07"
@@ -101,11 +137,15 @@ function Home() {
           />
 
 
+
+
         </div>
       </div>
 
 
-      <BottomNav />
+       <BottomNav />
+
+
     </div>
   );
 }

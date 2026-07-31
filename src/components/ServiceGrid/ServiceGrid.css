@@ -1,13 +1,15 @@
 .service-card {
     background: var(--white);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow);
+    box-shadow: rgb(36, 36, 8);
 
     padding: 18px;
 
     margin-top: -20px; /* sobe por cima do gradiente, como na imagem */
     position: relative;
     z-index: 1;
+    background-color: rgb(180, 209, 199);
+   
 }
 
 .service-title {
